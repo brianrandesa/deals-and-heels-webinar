@@ -7,12 +7,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        red: {
-          primary: '#CC0000',
-          dark: '#990000',
-          light: '#FF1A1A',
-        }
-      }
+        primary: '#DC2626',
+        accent: '#991B1B',
+        light: '#FEF2F2',
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+      },
     },
   },
   plugins: [],
